@@ -34,37 +34,6 @@ Python · Flask · TensorFlow · Keras · NumPy · Pillow · boto3 · Sentry
 └── wsgi.py                   # WSGI entry point
 ```
 
-## Getting Started
-
-### Prerequisites
-
-- Python 3.9 or later
-- pip
-- Cloud configuration required by the application's S3 and Sentry integrations
-
-### Installation
-
-```bash
-git clone https://github.com/Akashshiva/Indian_Paper_Currency_Classification.git
-cd Indian_Paper_Currency_Classification
-python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS/Linux
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-Configure secrets and cloud-service settings outside source control before starting the application.
-
-### Run Locally
-
-```bash
-python app/main.py
-```
-
-Then open the local URL shown by Flask and upload a supported currency image.
-
 ## API Behavior
 
 A successful upload returns JSON containing the available labels and prediction data. Invalid or unsupported uploads return a descriptive error response.
@@ -74,7 +43,3 @@ A successful upload returns JSON containing the available labels and prediction 
 - Predictions are only as reliable as the training data and image quality.
 - This is an educational computer-vision project, not a currency-authentication or anti-counterfeiting system.
 - Do not commit API keys, cloud credentials, or Sentry DSNs.
-
-## License
-
-No license has been specified. Add a license before using or distributing this project beyond personal or educational purposes.
